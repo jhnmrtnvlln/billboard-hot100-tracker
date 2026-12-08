@@ -50,7 +50,7 @@ What started as a personal effort to follow weekly Billboard chart movement in m
 3. **`h100_pubmat.xlsx`** — the publication layer. Pulls ranked data from the wide-format file via XLOOKUP and formats it into a clean, ranked weekly chart used for publishing online. Light and dark versions are both maintained, and the colors are driven by conditional formatting rules rather than manual fills.
 4. **`h100_dashboard.pbix`** — the visualization layer. A Power BI dashboard built on a proper relational model (fact table, Songs dimension, Calendar dimension, Year-End Periods table), visualizing chart trends and rankings with dynamic date-based slicing.
 
-As of **December 05, 2026**, the system is tracking **1000+ songs** and **40,000+ individual weekly data points**.
+As of **December 12, 2026**, the system is tracking **1000+ songs** and **40,000+ individual weekly data points**.
 
 ---
 
@@ -162,15 +162,16 @@ The final image is exported with Excel's **Copy as Picture → Save as Picture (
 
 ---
 
-## Example — YEAR-END 2027 WEEK December 5, 2026 (top 5)
+## Example — YEAR-END 2027 WEEK December 12, 2026 (top 5)
 
 | Rank | +/- | Song | Artist | Points | Gain | Peak | WO |
 |------|-----|------|--------|--------|------|------|----|
-| 1 | = | Choosin' Texas | Ella Langley | 1,632 | +211 | 1 | 58 |
-| 2 | +1 | Boston | Stella Lefty | 1,109 | +148 | 2 | 34 |
-| 3 | -1 | Patient Zero | Taylor Swift | 1,098 | +110 | 1 | 9 |
-| 4 | = | Dracula | Tame Impala & JENNIE | 1,039 | +130 | 3 | 61 |
-| 5 | = | Housewife | Tate McRae | 1,027 | +128 | 2 | 6 |
+| 1 | = | Choosin' Texas | Ella Langley | 1,826 | +211 | 1 | 59 |
+| 2 | = | Boston | Stella Lefty | 1,249 | +140 | 2 | 35 |
+| 3 | = | Patient Zero | Taylor Swift | 1,203 | +105 | 1 | 10 |
+| 4 | +1 | Housewife | Tate McRae | 1,149 | +122 | 2 | 7 |
+| 5 | -1 | Dracula | Tame Impala & JENNIE | 1,039 | +0 | 3 | 61 |
+
 
 
 ---
