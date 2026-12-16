@@ -47,7 +47,7 @@ What started as a personal effort to follow weekly Billboard chart movement in m
 
 1. **`h100_raw.csv`** — the automated data layer. A Python script (`fetch_billboard.py`) pulls each week's official chart stats (rank, peak position, weeks on chart, last-week position) directly from Billboard. Points — a custom metric not published by Billboard, sourced from public prediction data and corrected against the official chart — are entered manually into the same file.
 2. **`h100_wide.xlsx`** — the reporting layer. Reshapes the long-format raw data back into a wide, week-by-week view (one sheet per tracking period, e.g. `(2025)`, `(2026)`, `(REAL-TIME 2026)`, `(2027)`) for visual growth-tracking and to feed the publication file. It also keeps the long-format `h100_raw` sheet with a `title|artist|date` key per row.
-3. **`h100_pubmat.xlsx`** — the publication layer. Pulls ranked data from the wide-format file via XLOOKUP and formats it into a clean, ranked weekly chart used for publishing online. Light and dark versions are both maintained, and the colors are driven by conditional formatting rules rather than manual fills.
+3. **`h100_pubmat.xlsx`** — the publication layer. Pulls ranked data from the wide-format file via XLOOKUP and formats it into a clean, ranked weekly chart used for publishing online. The colors are driven by conditional formatting rules rather than manual fills.
 4. **`h100_dashboard.pbix`** — the visualization layer. A Power BI dashboard built on a proper relational model (fact table, Songs dimension, Calendar dimension, Year-End Periods table), visualizing chart trends and rankings with dynamic date-based slicing.
 
 As of **December 12, 2026**, the system is tracking **1000+ songs** and **40,000+ individual weekly data points**.
@@ -117,7 +117,7 @@ CALCULATE (
 Starting a new year-end is one new row in `Year-End Periods`; a custom calendar-year page needs no new data at all.
 
 **Dashboard design (Power BI):**
-The dashboard was redesigned around a single color scheme: a black banner with a neon-green header and a dark charcoal page. Rows are tinted by movement (green for climbed, red for dropped), the `+/-` column uses ▲/▼ with matching font colors, and Points and Gain use tiered conditional formatting (not locked, top 100, 50, 25, 10 locked). Column widths are fixed so values going from three to five digits don't shift the layout, and the finished page is duplicated as the template for each new period.
+The dashboard rows are tinted by movement (green for climbed, red for dropped), the `+/-` column uses ▲/▼ with matching font colors, and Points and Gain use tiered conditional formatting (not locked, top 100, 50, 25, 10 locked). Column widths are fixed so values going from three to five digits don't shift the layout, and the finished page is duplicated as the template for each new period.
 
 **Publication layer (Excel):**
 `h100_pubmat.xlsx` mirrors the ranked output from the wide-format file using XLOOKUP, then formats it into a clean weekly leaderboard — rank, movement, points, gain, peak, and weeks on chart — ready to publish. Colors are applied by conditional formatting rules, so the same sheet updates itself each week:
@@ -154,7 +154,7 @@ The final image is exported with Excel's **Copy as Picture → Save as Picture (
 | `run_billboard.bat` | One-click launcher for the script |
 | `h100_raw.csv` | Long-format source data — chart stats (automated) + points (manual) |
 | `h100_wide.xlsx` | Reshaped wide-format reporting layer |
-| `h100_pubmat.xlsx` | Formatted publication output, linked via XLOOKUP, with conditional-format color rules (light and dark versions) |
+| `h100_pubmat.xlsx` | Formatted publication output, linked via XLOOKUP, with conditional-format color rules |
 | `h100_dashboard.pbix` | Rebuilt Power BI dashboard — open with Power BI Desktop (free) |
 | `h100_dashboard_screenshot.png` | Sample screenshot — Power BI visualization layer |
 | `h100_pubmat_table.png` | Sample screenshot — Excel publication output |
