@@ -37,7 +37,7 @@ The rebuild wasn't just automation for its own sake — it fixed several real pr
 
 
 ### Published Output — Twitter/X
-![Published Chart Output](v2-python-automated/h100_pubmat_final.jpg)
+![Published Chart Output](v2-python-automated/h100_pubmat_final.png)
 
 ---
 
@@ -158,19 +158,19 @@ The final image is exported with Excel's **Copy as Picture → Save as Picture (
 | `h100_dashboard.pbix` | Rebuilt Power BI dashboard — open with Power BI Desktop (free) |
 | `h100_dashboard_screenshot.png` | Sample screenshot — Power BI visualization layer |
 | `h100_pubmat_table.png` | Sample screenshot — Excel publication output |
-| `h100_pubmat_final.jpg` | Sample — final graphic published to social media |
+| `h100_pubmat_final.png` | Sample — final graphic published to social media |
 
 ---
 
-## Example — YEAR-END 2027 WEEK December 12, 2026 (top 5)
+## Example — YEAR-END 2027 WEEK December 19, 2026 (top 5)
 
 | Rank | +/- | Song | Artist | Points | Gain | Peak | WO |
 |------|-----|------|--------|--------|------|------|----|
-| 1 | = | Choosin' Texas | Ella Langley | 1,826 | +211 | 1 | 59 |
-| 2 | = | Boston | Stella Lefty | 1,249 | +140 | 2 | 35 |
-| 3 | = | Patient Zero | Taylor Swift | 1,203 | +105 | 1 | 10 |
-| 4 | +1 | Housewife | Tate McRae | 1,149 | +122 | 2 | 7 |
-| 5 | -1 | Dracula | Tame Impala & JENNIE | 1,039 | +0 | 3 | 61 |
+| 1 | = | Choosin' Texas | Ella Langley | 1,826 | +0 | 1 | 59 |
+| 2 | = | Boston | Stella Lefty | 1,390 | +141 | 2 | 36 |
+| 3 | = | Patient Zero | Taylor Swift | 1,308 | +105 | 1 | 11 |
+| 4 | = | Housewife | Tate McRae | 1,274 | +125 | 2 | 8 |
+| 5 | +1 | Stupid Song | Olivia Rodrigo | 1,151 | +122 | 3 | 26 |
 
 
 
