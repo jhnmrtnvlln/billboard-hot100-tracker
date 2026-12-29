@@ -50,7 +50,7 @@ What started as a personal effort to follow weekly Billboard chart movement in m
 3. **`h100_pubmat.xlsx`** — the publication layer. Pulls ranked data from the wide-format file via XLOOKUP and formats it into a clean, ranked weekly chart used for publishing online. The colors are driven by conditional formatting rules rather than manual fills.
 4. **`h100_dashboard.pbix`** — the visualization layer. A Power BI dashboard built on a proper relational model (fact table, Songs dimension, Calendar dimension, Year-End Periods table), visualizing chart trends and rankings with dynamic date-based slicing.
 
-As of **December 26, 2026**, the system is tracking **1000+ songs** and **40,000+ individual weekly data points**.
+As of **January 2, 2027**, the system is tracking **1000+ songs** and **40,000+ individual weekly data points**.
 
 ---
 
@@ -162,15 +162,15 @@ The final image is exported with Excel's **Copy as Picture → Save as Picture (
 
 ---
 
-## Example — YEAR-END 2027 WEEK December 26, 2026 (top 5)
+## Example — YEAR-END 2027 WEEK January 2, 2027 (top 5)
 
 | Rank | +/- | Song | Artist | Points | Gain | Peak | WO |
 |------|-----|------|--------|--------|------|------|----|
-| 1 | = | Choosin' Texas | Ella Langley | 1,826 | +0 | 1 | 59 |
-| 2 | +4 | All I Want For Christmas Is You | Mariah Carey | 1,534 | +393 | 1 | 86 |
-| 3 | -1 | Boston | Stella Lefty | 1,525 | +135 | 2 | 37 |
-| 4 | +5 | Last Christmas | Wham! | 1,534 | +1,480 | 2 | 60 |
-| 5 | -2 | Patient Zero | Taylor Swift | 1,409 | +101 | 1 | 12 |
+| 1 | +1 | All I Want For Christmas Is You | Mariah Carey | 2,104 | +570 | 1 | 87 |
+| 2 | +2 | Last Christmas | Wham! | 2,027 | +547 | 2 | 67 |
+| 3 | +4 | Jingle Bell Rock | Bobby Helms | 1,918 | +541 | 2 | 75 |
+| 4 | +4 | Rockin' Around The Christmas Tree | Brenda Lee | 1,869 | +542 | 1 | 78 |
+| 5 | -4 | Choosin' Texas | Ella Langley | 1,826 | +0 | 1 | 59 |
 
 
 
